@@ -1,0 +1,2 @@
+FROM C:\Users\s-rin\Documents\GitHub\imouto_study\model\models\lmstudio-community\Qwen3-8B-GGUF\Qwen3-8B-Q6_K.gguf
+TEMPLATE """{{ .Prompt }}"""

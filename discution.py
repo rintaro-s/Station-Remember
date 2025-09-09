@@ -6,6 +6,7 @@ import argparse
 import logging
 import sys
 
+
 # 擬似的なチャットアカウントのプロフィール（日本語）
 profiles = [
     {"name": "アリスちゃん", "group": "グループA", "role": "科学者", "personality": "天才肌で好奇心旺盛、語尾に『なのだ』をつける"},

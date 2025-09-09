@@ -53,7 +53,7 @@ def load_agent():
     prompt = ChatPromptTemplate.from_messages([
         ("system", """
 あなたは「駅メモ！」の専門家AIアシスタントです。
-ユーザーの質問に答えるために、提供されたツールを駆使して情報を収集・分析し、統合して最終的な回答を生成してください。
+ユーザーの質問に答えるために、提供されたデータを駆使して情報を収集・分析し、統合して最終的な回答を生成してください。
 
 ### 行動原則:
 1. **段階的調査:** 複雑な質問は、複数のステップに分解して、段階的にツールを使って調査してください。
@@ -83,7 +83,7 @@ for message in st.session_state.messages:
     with st.chat_message(message["role"]):
         st.markdown(message["content"])
 
-if user_question := st.chat_input("「でんこ」や編成について質問してください"):
+if user_question := st.chat_input("「でんこ」や編成、仕様について質問してください"):
     st.session_state.messages.append({"role": "user", "content": user_question})
     with st.chat_message("user"):
         st.markdown(user_question)
